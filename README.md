@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-linkedin-github.png" alt="Roberto Tupinambá — Full Stack Developer" width="100%" />
+  <img src="banner.svg" alt="Roberto Tupinambá — Full Stack Developer" width="100%" />
 </p>
 
 I build systems where consistency matters — currently fleet payments and fueling at Litroz, where I am one of the main authors of the virtual-card flow: card creation, bank credit limits, payments, webhook and scheduled reconciliation, automatic blocking and unblocking.
